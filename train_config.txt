@@ -1,0 +1,12 @@
+# minding CPU baseline config -- written by the menu, read at startup.
+# Delete this file to fall back to Train::default().
+blocks=4
+hidden_dim=128
+head_num=4,4,4
+dff=512
+ctx_len=256
+batch_size=4
+lr=0.01
+total_steps=1000
+ckpt_every=250
+data_set_dir=dataset

@@ -1,0 +1,11 @@
+/target
+/dataset/*
+!/dataset/.gitkeep
+/data
+/output
+/.workbuddy-ai/
+/.vscode/
+/scripts/
+/.tools/
+/gpu/
+/terminal_bpe.txt
